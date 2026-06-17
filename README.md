@@ -1,16 +1,16 @@
-## Hi there 👋
+# Pedro Monteiro
 
-<!--
-**pedrowlv/pedrowlv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science and Engineering student, 3rd Year 
 
-Here are some ideas to get you started:
+Currently looking to gain a deeper knowledge in distributed systems and cybersecurity, while also hoping to gain some real experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+* **Languages:** Kotlin, Java, JavaScript, Python, TypeScript
+* **Backend:** Spring Boot, PostgreSQL, JDBI, JPA
+* **Frontend & Mobile:** React, React Native, Jetpack Compose
+* **Communications & Infrastructure:** WebSockets, Server-Sent Events (SSE), Docker
+
+## Contact
+
+* Email: [pedro042005@gmail.com](mailto:pedro042005@gmail.com)
