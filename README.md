@@ -1,6 +1,6 @@
 # Pedro Monteiro
 
-Computer Science and Engineering student, 3rd Year 
+Bsc in Computer Science and Engineering student, 1st Year 
 
 Currently looking to gain a deeper knowledge in distributed systems and cybersecurity, while also hoping to gain some real experience.
 
